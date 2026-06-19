@@ -15,4 +15,3 @@ logs/
 checkpoints/
 
 .DS_Store
-cgan.ipynb
